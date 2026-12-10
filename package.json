@@ -16,7 +16,7 @@
     "@modelcontextprotocol/sdk": "^1.25.2",
     "agents": "^0.7.5",
     "mcp-handler": "^1.0.7",
-    "next": "^15",
+    "next": "^16",
     "react": "^19",
     "react-dom": "^19",
     "zod": "^3"
