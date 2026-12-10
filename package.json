@@ -27,7 +27,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "typescript": "^5",
-    "wrangler": "^4.71.0"
+    "wrangler": "^4.172.1"
   },
   "engines": {
     "node": "26.x"
